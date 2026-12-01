@@ -48,7 +48,7 @@ jobs:
           echo "index.html $(wc -c < _site/index.html) bytes, \
           $(find _site -name '*.html' | wc -l) html files total"
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
 
