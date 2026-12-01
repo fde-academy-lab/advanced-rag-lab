@@ -89,7 +89,7 @@ jobs:
     timeout-minutes: 12
     permissions: {}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false      # nothing here should be able to push
           ref: main                       # grade against the units on main, not a fork's copy
@@ -134,7 +134,7 @@ jobs:
       discussions: write
       issues: write            # labels live on the issues API even when applied to a discussion
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }

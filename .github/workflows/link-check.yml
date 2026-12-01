@@ -14,7 +14,7 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Runs the same checker as `make lint`, rather than an inline copy of it. The inline
       # version drifted: it lacked the ../../discussions skip and could not see that an empty
       # directory is untracked, so it failed on links that were fine and passed on ones that
@@ -26,7 +26,7 @@ jobs:
     name: Mermaid renders on GitHub
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
