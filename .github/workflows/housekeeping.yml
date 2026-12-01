@@ -41,7 +41,7 @@ jobs:
       contents: write          # deleting a ref is a contents write; nothing else is needed
       pull-requests: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
@@ -62,7 +62,7 @@ jobs:
       discussions: write
       issues: write          # labels live on the issues API even when applied to a discussion
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
